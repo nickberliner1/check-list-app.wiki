@@ -11,7 +11,18 @@ On the main screen, you can add whatever and however many tasks you'd like by ty
 ### Architecture
 This app uses MVC architecture, where the Controller interacts with the Model and View. This allows users to manage tasks without reloading the page.
 
-### Files and methods
-**index.html**
-**index.css**
+### Javascript files and methods
 
+* **app.js**
+
+* **controller.js**
+
+* **helpers.js**
+
+* **model.js**
+
+* **store.js**
+
+* **template.js**
+
+* **view.js**
