@@ -11,7 +11,7 @@ On the main screen, you can add whatever and however many tasks you'd like by ty
 ### Architecture
 This app uses MVC architecture, where the Controller interacts with the Model and View. This allows users to manage tasks without reloading the page.
 
-### Javascript files and methods
+### Javascript files, methods, and functions
 
 * **app.js** - _Creates new To-Do List_
 
@@ -36,6 +36,11 @@ This app uses MVC architecture, where the Controller interacts with the Model an
     * `_updateFilterState()` - Simply updates the filter nav's selected states.
 
 * **helpers.js**
+    * Simply updates the filter nav's selected states
+    * Attach a handler to event for all elements that match the selector,
+      now or in the future, based on a root element
+    * Find the element's parent with the given tag name
+    * Allow for looping on nodes by chaining
 
 * **model.js**
 
