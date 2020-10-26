@@ -1,4 +1,4 @@
-There were already quite a few unit tests, however I added 9 more to the ControllerSpec.js file.
+There were already quite a few unit tests, however I added 9 more to the `ControllerSpec.js` file.
 
 (In order of where they were written)
 1. It should show entries on startup `(line 62)`
