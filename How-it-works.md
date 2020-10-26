@@ -14,6 +14,7 @@ This app uses MVC architecture, where the Controller interacts with the Model an
 ### Javascript files and methods
 
 * **app.js**
+    * Creates new To-Do List
 
 * **controller.js**
 
