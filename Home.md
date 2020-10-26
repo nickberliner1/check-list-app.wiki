@@ -1,5 +1,3 @@
-## Welcome to the check-list-app wiki!
-
 ### Navigation
 
 * [How It Works](https://github.com/nickberliner1/check-list-app/wiki/How-it-works)
