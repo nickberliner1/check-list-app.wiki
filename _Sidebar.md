@@ -1,3 +1,5 @@
+[Home](https://github.com/nickberliner1/check-list-app/wiki)
+
 1. [How It Works](https://github.com/nickberliner1/check-list-app/wiki/How-it-works)
 
 2. [Bugs Fixed](https://github.com/nickberliner1/check-list-app/wiki/Bugs-fixed)
