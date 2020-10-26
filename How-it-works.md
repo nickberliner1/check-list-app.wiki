@@ -42,7 +42,17 @@ This app uses MVC architecture, where the Controller interacts with the Model an
     * Find the element's parent with the given tag name
     * Allow for looping on nodes by chaining
 
-* **model.js**
+* **model.js** - _Creates a new Model instance and hooks up the storage_
+    * `create()` - Creates a new todo model.
+    * `read()` - Finds and returns a model in storage. If no query is given it'll simply
+		 return everything. If you pass in a string or number it'll look that up as
+		 the ID of the model to find. Lastly, you can pass it an object to match
+		 against.
+    * `update()` - Updates a model by giving it an ID, data to update, and a callback to fire when
+		   the update is complete.
+    * `remove()` - Removes a model from storage.
+    * `removeAll()` - WARNING: Will remove ALL data from storage.
+    * `getCount()` - Returns a count of all todos.
 
 * **store.js**
 
