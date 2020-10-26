@@ -13,10 +13,13 @@ This app uses MVC architecture, where the Controller interacts with the Model an
 
 ### Javascript files and methods
 
-* **app.js**
-    * Creates new To-Do List
+* **app.js** - _Creates new To-Do List_
 
-* **controller.js**
+* **controller.js** - _Takes a model and view and acts as the controller between them_
+    * `setView()` - Loads and initialises the view
+    * `showAll()` - An event to fire on load. Will get all items and display them in the todo list
+    * `showActive()` - Renders all active tasks
+    * `showCompleted()` - Renders all completed tasks
 
 * **helpers.js**
 
