@@ -11,7 +11,7 @@ Competitor site is listed [here](https://todolistme.net), and was evaluated usin
 ![Competitor App Loading Time](https://github.com/nickberliner1/check-list-app/blob/main/performance_screenshots/competitor_app/competitor_app_loading_time.png)
 
 ### Page loading time
-1.84 s
+6.2 s
 ### DOM loading time
 5.9 s
 ### Requests sent 
