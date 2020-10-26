@@ -13,6 +13,6 @@ Competitor site is listed [here](https://todolistme.net), and was evaluated usin
 ### Page loading time
 1.84 s
 ### DOM loading time
-1.85 s
+5.9 s
 ### Requests sent 
 63
