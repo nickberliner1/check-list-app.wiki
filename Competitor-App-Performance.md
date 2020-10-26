@@ -1,4 +1,4 @@
-Competitor site is hosted under !(https://todolistme.net), and was evaluated using Chrome Dev Tools.
+Competitor site is listed [here](https://todolistme.net), and was evaluated using Chrome Dev Tools.
 
 
 
