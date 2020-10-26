@@ -54,8 +54,19 @@ This app uses MVC architecture, where the Controller interacts with the Model an
     * `removeAll()` - WARNING: Will remove ALL data from storage.
     * `getCount()` - Returns a count of all todos.
 
-* **store.js**
+* **store.js** - _Creates a new client side storage object and will create an empty collection if no collection already exists_
+    * `find()` - Finds items based on a query given as a JS object.
+    * `findAll()` - Will retrieve all data from the collection.
+    * `save()` - Will save the given data to the DB. If no item exists it will create a new
+		 item, otherwise it'll simply update an existing item's properties.
+    * `remove()` - Will remove an item from the Store based on its ID.
+    * `drop()` - Will drop all storage and start fresh.
 
-* **template.js**
+* **template.js** - _Sets up defaults for all the Template methods such as a default template_
+    * `show()` - Creates an `<li>` HTML string and returns it for placement in your app.
+    * `itemCounter()` - Displays a counter of how many to dos are left to complete.
+    * `clearCompletedButton()` - Updates the text within the "Clear completed" button.
 
-* **view.js**
+* **view.js** - _View that abstracts away the browser's DOM completely. It has two simple entry points:_
+    * `bind()` - Takes a todo application event and registers the handler.
+    * `render()` - Renders the given command with the options.
