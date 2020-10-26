@@ -20,6 +20,20 @@ This app uses MVC architecture, where the Controller interacts with the Model an
     * `showAll()` - An event to fire on load. Will get all items and display them in the todo list
     * `showActive()` - Renders all active tasks
     * `showCompleted()` - Renders all completed tasks
+    * `addItem()` - An event to fire whenever you want to add an item. Simply pass in the event
+		    object and it'll handle the DOM insertion and saving of the new item.
+    * `editItem()` - Triggers the item editing mode.
+    * `editItemSave()` - Finishes the item editing mode successfully.
+    * `editItemCancel()` - Cancels the item editing mode.
+    * `removeItem()` - By giving it an ID it'll find the DOM element matching that ID,
+		       remove it from the DOM and also remove it from storage.
+    * `removeCompletedItems()` - ill remove all completed items from the DOM and storage.
+    * `toggleComplete()` - Give it an ID of a model and a checkbox and it will update the item
+			   in storage based on the checkbox's state.
+    * `toggleAll()` - Will toggle ALL checkboxes' on/off state and completeness of models.
+    * `_updateCount()` - Updates the pieces of the page which change depending on the remaining number of todos.
+    * `_filter()` - Re-filters the todo items, based on the active route.
+    * `_updateFilterState()` - Simply updates the filter nav's selected states.
 
 * **helpers.js**
 
