@@ -1,1 +1,0 @@
-I was given this app already written, but with some bugs and performance issues. I'm going through and fixing it all, adding tests with Jasmine, and documenting my process as well as how the app works along the way (so future developers don't run into my same problems).
