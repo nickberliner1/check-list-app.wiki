@@ -10,3 +10,5 @@ There were already quite a few unit tests, however I added 9 more to the `Contro
 7. It should update the view `(line 189)`
 8. It should add a new todo to the model `(line 204)`
 9. It should remove an entry from the model `(line 253)`
+
+![Jasmine tests successful](https://github.com/nickberliner1/check-list-app/blob/main/performance_screenshots/my_app/jasmine_tests_successful.png)
