@@ -16,4 +16,6 @@ App was evaluated using Chrome Dev Tools
 13
 
 
+## Improvements and things to watch out for
+Honestly, this app is extremely quick and easy to maintain, mainly because there are no images to load and because of the MVC architecture. As the app gets bigger and more functionality is added, it's important to follow the same structure and keep the amount of images or icons low. One way to do this is to use something like FontAwesome, rather than having every loaded image be another request sent.
 
