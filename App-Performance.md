@@ -17,5 +17,7 @@ App was evaluated using Chrome Dev Tools
 
 
 ## Improvements and things to watch out for
-Honestly, this app is extremely quick and easy to maintain, mainly because there are no images to load and because of the MVC architecture. The accessibility could absolutely be improved, using aria. As the app gets bigger and more functionality is added, it's important to follow the same structure and keep the amount of images or icons low. One way to do this is to use something like FontAwesome, rather than having every loaded image be another request sent. 
 
+Honestly, this app is extremely quick and easy to maintain, mainly because there are no images to load and because of the MVC architecture, as well as the fact that it has no dependancies (no library or framework, just vanillaJS). The accessibility could absolutely be improved, using aria. 
+
+As the app gets bigger and more functionality is added, it's important to follow the same structure and keep the amount of images or icons low. One way to do this is to use something like FontAwesome, rather than having every loaded image be another request sent. 
